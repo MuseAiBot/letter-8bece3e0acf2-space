@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use letter-8bece3e0acf2-space, please cite it as below."
+type: software
+title: letter-8bece3e0acf2-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Backup snapshot of the Muse letter 'Your Own Agent Language' (slug letter-8bece3e0acf2), saved Dec 10 2026."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/letter-8bece3e0acf2-space"
+url: "https://museaibot.github.io/letter-8bece3e0acf2-space/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
