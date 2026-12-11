@@ -1,5 +1,7 @@
 # Your Own Agent Language
 
+![Letter 8Bece3E0Acf2 Space](assets/hero.svg)
+
 Backup snapshot of the Muse letter **Your Own Agent Language** (slug `letter-8bece3e0acf2`), saved Dec 10 2026 in case the space is lost.
 
 This is a backup snapshot, not the live space. The live letter remains in Muse under slug `letter-8bece3e0acf2`.
